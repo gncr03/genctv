@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:gravity="center"
+    android:background="#121212">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="GENÇ TV"
+        android:textSize="32sp"
+        android:textColor="#FF5722"
+        android:textStyle="bold" />
+
+    <EditText android:id="@+id/etUrl" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Sunucu URL (http://...)" android:textColorHint="#888888" android:textColor="#FFFFFF" android:layout_marginTop="24dp" />
+    <EditText android:id="@+id/etUser" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Kullanıcı Adı" android:textColorHint="#888888" android:textColor="#FFFFFF" />
+    <EditText android:id="@+id/etPass" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Şifre" android:inputType="textPassword" android:textColorHint="#888888" android:textColor="#FFFFFF" />
+
+    <Button android:id="@+id/btnLogin" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="GİRİŞ YAP" android:layout_marginTop="24dp" />
+</LinearLayout>
